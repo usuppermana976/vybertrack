@@ -56,6 +56,28 @@ Berikut adalah alur penggunaan aplikasi untuk mendemokan sistem:
 
 ---
 
+## 📐 Perancangan Sistem (System Design)
+
+Berikut adalah dokumentasi visual mengenai alur dan struktur database aplikasi VyberTrack:
+
+### 1. Entity Relationship Diagram (ERD)
+Diagram ini menggambarkan struktur penyimpanan data dalam sistem. Terdapat dua entitas utama yaitu **Users** dan **Tickets** yang memiliki relasi *One-to-Many* (Satu User dapat memiliki banyak Tiket).
+
+![ERD Diagram]
+<img width="1080" height="589" alt="erd" src="https://github.com/user-attachments/assets/be338d28-ff08-411c-9997-2f65c898cea6" />
+
+> *Gambar: Struktur Database VyberTrack yang efisien dan ternormalisasi.*
+
+### 2. UML Use Case Diagram
+<img width="1400" height="1000" alt="uml" src="https://github.com/user-attachments/assets/0d1e6ca3-d501-4f8b-93e1-5a03dd179e0d" />
+
+Diagram ini menjelaskan interaksi antara aktor dengan sistem. Terlihat jelas pembagian hak akses (RBAC) dimana **Karyawan** fokus pada pelaporan, sedangkan **Supervisor** fokus pada manajemen dan monitoring.
+
+![UML Use Case Diagram](masukkan-nama-file-uml-kamu-disini.png)
+> *Gambar: Peta fitur berdasarkan hak akses pengguna.*
+
+---
+
 ## 🛠️ Teknologi yang Digunakan (Tech Stack)
 
 * **Backend Framework:** Laravel 12.x
